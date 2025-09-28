@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>SuperDesi.AI - AI Consulting, Automation & Strategy for SMEs
+</title>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="googlebot" content="index, follow">
+<meta name="bingbot" content="index, follow">
+    
+    <meta name="description" content="Get a modern website and practical AI automation with SuperDesi. Faster load times, more leads, and less manual admin for small businesses." />
+    <link rel="canonical" href="https://superdesi.ai/" />
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- AOS CSS -->
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<!-- Make sure to include GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.1/gsap.min.js"></script>
+
+<script>
+  // Animate hero text on page load
+  window.addEventListener("load", () => {
+    gsap.from(".hero-video-title", {
+      y: 50,
+      opacity: 0,
+      duration: 1,
+      ease: "power3.out"
+    });
+
+    gsap.from(".hero-video-description", {
+      y: 50,
+      opacity: 0,
+      duration: 1,
+      delay: 0.3,
+      ease: "power3.out"
+    });
+
+    gsap.from(".hero-video-buttons", {
+      y: 50,
+      opacity: 0,
+      duration: 1,
+      delay: 0.6,
+      ease: "power3.out"
+    });
+  });
+</script>
+
+
+<script>
+    // script.js
+document.querySelectorAll('.package-btn').forEach(btn => {
+  btn.addEventListener('click', (e) => {
+    e.preventDefault();
+    const target = document.querySelector('#contact-form');
+    if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+});
+
+</script>
+</head>
+<body>
+    <!-- Navigation -->
+<!-- <nav class="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <a href="/">
+        <img src="img/logo_transparent.png" alt="SuperDesi" class="logo-image">
+      </a>
+    </div>
+
+    <!-- Hamburger button (outside logo) -->
+    <!-- <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Toggle menu" aria-expanded="false">
+      ☰
+    </button> -->
+
+    <!-- <div class="nav-menu">
+      <a href="#services" class="nav-link">What We Do</a>
+      <a href="#target-audience" class="nav-link">Who It's For</a>
+      <a href="#superdesi-way" class="nav-link">Our Process</a>
+      <a href="#packages" class="nav-link">Packages</a>
+      <a href="#faq" class="nav-link">FAQs</a>
+      <a href="#contact-form" class="nav-cta">Book Your Free Consultation</a>
+    </div>
+  </div>
+</nav>  --> -->
+
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <!-- Logo -->
+    <div class="nav-logo">
+      <a href="/">
+        <img src="img/logo_transparent.png" alt="SuperDesi" class="logo-image">
+      </a>
+    </div>
+
+    <!-- Hamburger button -->
+    <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Toggle menu">
+      ☰
+    </button>
+
+    <!-- Menu Links -->
+    <div class="nav-menu">
+      <a href="#services" class="nav-link">What We Do</a>
+      <a href="#target-audience" class="nav-link">Who It's For</a>
+      <a href="#superdesi-way" class="nav-link">Our Process</a>
+      <a href="#packages" class="nav-link">Packages</a>
+      <a href="#faq" class="nav-link">FAQs</a>
+      <a href="#contact-form" class="nav-cta">Book Your Free Consultation</a>
+    </div>
+  </div>
+</nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero-video">
+        <video
+            src="https://superdesi.ai/img/3209828-hd_1920_1080_25fps.mp4"
+            autoplay
+            loop
+            muted
+            playsinline
+            class="hero-video-bg"
+        ></video>
+        <div class="hero-video-overlay"></div>
+        
+        <div class="hero-video-content">
+            <h1 class="hero-video-title">
+                A Fast Website + AI Automations = More Leads, Less Stress
+            </h1>
+            <p class="hero-video-description">
+                Affordable one-page websites and practical AI tools for small businesses who want enquiries without extra admin.
+            </p>
+            <div class="hero-video-buttons">
+                <a href="#contact-form" class="btn-primary-video">
+                    Book Your Free Consultation
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" style="margin-left: 8px;">
+                        <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problems Section -->
+    <!-- <section class="problems">
+        <div class="container">
+            <h2 class="section-title">If you’re running a small business, you’ve likely faced these headaches…</h2>
+            <div class="problems-grid">
+                <div class="problem-item">
+                    <div class="problem-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M9 9h6v6H9z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <p>"My site looks fine on desktop but a mess on mobile."</p>
+                </div>
+                <div class="problem-item">
+                    <div class="problem-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                    <p>"Leads are inconsistent and half of them go missing in our inbox."</p>
+                </div>
+                <div class="problem-item">
+                    <div class="problem-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                            <polyline points="12,6 12,12 16,14" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <p>"Quoting, follow-ups, and admin steal hours every week."</p>
+                </div>
+                <div class="problem-item">
+                    <div class="problem-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" stroke="currentColor" stroke-width="2"/>
+                            <line x1="12" y1="9" x2="12" y2="13" stroke="currentColor" stroke-width="2"/>
+                            <line x1="12" y1="17" x2="12.01" y2="17" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <p>"I don't have time to keep the site updated."</p>
+                </div>
+            </div>
+            
+            <div class="cost-section">
+                <h3 class="cost-title">The quiet cost of 'good enough'.</h3>
+                <p class="cost-description">
+                    Lost leads. Late nights. Hidden costs of a slow or outdated site. If your website isn't built for speed and clarity—and your processes aren't automated—you're paying for it in lost leads and late nights.
+                
+                </p>
+            </div>
+        </div>
+    </section> -->
+
+    <section class="problems">
+  <div class="container">
+    <h2 class="section-title">
+      If you’re running a <span>small business</span>, you’ve likely faced these headaches…
+    </h2>
+
+    <div class="problems-grid">
+      <div class="problem-item">
+        <div class="problem-icon blue">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="2"/>
+            <path d="M9 9h6v6H9z" fill="currentColor"/>
+          </svg>
+        </div>
+        <p>"My site looks fine on desktop but a mess on mobile."</p>
+      </div>
+
+      <div class="problem-item">
+        <div class="problem-icon green">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"
+              stroke="currentColor" stroke-width="2" fill="none"/>
+          </svg>
+        </div>
+        <p>"Leads are inconsistent and half of them go missing in our inbox."</p>
+      </div>
+
+      <div class="problem-item">
+        <div class="problem-icon orange">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+            <polyline points="12,6 12,12 16,14" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <p>"Quoting, follow-ups, and admin steal hours every week."</p>
+      </div>
+
+      <div class="problem-item">
+        <div class="problem-icon red">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"
+              stroke="currentColor" stroke-width="2"/>
+            <line x1="12" y1="9" x2="12" y2="13" stroke="currentColor" stroke-width="2"/>
+            <line x1="12" y1="17" x2="12.01" y2="17" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <p>"I don't have time to keep the site updated."</p>
+      </div>
+    </div>
+
+    <div class="cost-section">
+      <h3 class="cost-title">The quiet cost of 'good enough'.</h3>
+      <p class="cost-description">
+        <strong>Lost leads.</strong> <strong>Late nights.</strong> <strong>Hidden costs</strong> of a slow or outdated site.
+        If your website isn't built for speed and clarity—and your processes aren't automated—
+        you're paying for it in lost leads and late nights.
+      </p>
+    </div>
+  </div>
+</section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">What we do (in plain English)</h2>
+            <p class="section-subtitle">
+                We build fast, mobile-first websites and practical AI automations that save time and get results.
+            
+            
+            
+            </p>
+            
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Web Development" />
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="currentColor" stroke-width="2" fill="none"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Web Design & Development</h3>
+                        <p class="service-description">Fast, mobile-first sites that feel modern, load quickly, and make it easy to enquire or call.</p>
+                        <ul class="service-features">
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Fast, mobile-first websites → Get enquiries anytime, anywhere.
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Clear messaging and layout
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Clear dashboards → Know exactly what’s working.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="AI Automation" />
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="currentColor" stroke-width="2" fill="none"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">AI Automation for SMEs</h3>
+                        <p class="service-description">Automations that remove repetitive tasks so you can focus on customers.</p>
+                        <ul class="service-features">
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                AI-powered automations → Never lose a lead again.
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Human-sounding auto-responses
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                Appointment scheduling & reminders
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Target Audience Section -->
+    <!-- <section id="target-audience" class="target-audience">
+        <div class="container">
+            <h2 class="section-title">Who we're best for</h2>
+            <p class="section-subtitle">
+                If your current presence is just a Google Business Profile or a site that looks dated—we'll give you a clean, credible site and automate the essentials.
+            </p>
+            
+            <div class="audience-grid">
+                <div class="audience-card">
+                    <div class="audience-image">
+                        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Home & Field Services" />
+                    </div>
+                    <div class="audience-content">
+                        <div class="audience-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                <path d="M8 16L16 8L24 16" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M8 16V24C8 25.1046 8.89543 26 10 26H22C23.1046 26 24 25.1046 24 24V16" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="audience-title">Home & Field Services</h3>
+                        <p class="audience-description">HVAC, plumbers, electricians, roofers, landscapers, painters</p>
+                    </div>
+                </div>
+                
+                <div class="audience-card">
+                    <div class="audience-image">
+                        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Clinics & Micro-practices" />
+                    </div>
+                    <div class="audience-content">
+                        <div class="audience-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                <path d="M16 6C13.7909 6 12 7.79086 12 10C12 12.2091 13.7909 14 16 14C18.2091 14 20 12.2091 20 10C20 7.79086 18.2091 6 16 6Z" stroke="white" stroke-width="2"/>
+                                <path d="M16 18C11.5817 18 8 21.5817 8 26H24C24 21.5817 20.4183 18 16 18Z" stroke="white" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3 class="audience-title">Clinics & Micro-practices</h3>
+                        <p class="audience-description">Dentists, physios, chiropractors</p>
+                    </div>
+                </div>
+                
+                <div class="audience-card">
+                    <div class="audience-image">
+                        <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Personal & Micro-B2B" />
+                    </div>
+                    <div class="audience-content">
+                        <div class="audience-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                <rect x="6" y="6" width="20" height="14" rx="2" stroke="white" stroke-width="2"/>
+                                <circle cx="16" cy="13" r="3" stroke="white" stroke-width="2"/>
+                                <path d="M6 26L10 22L16 28L22 22L26 26" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="audience-title">Personal & Micro-B2B</h3>
+                        <p class="audience-description">Photographers, trainers, bookkeepers, IT support</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <section id="target-audience" class="target-audience">
+    <div class="container">
+        <h2 class="section-title">Who we're best for</h2>
+        <p class="section-subtitle">
+            If your current presence is just a Google Business Profile or a site that looks dated—we'll give you a clean, credible site and automate the essentials.
+        </p>
+
+        <div class="audience-grid">
+            <!-- Card 1 -->
+            <div class="audience-card">
+                <div class="audience-image">
+                    <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Home & Field Services" />
+                    <div class="image-overlay"></div>
+                </div>
+                <div class="audience-content">
+                    <div class="audience-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M8 16L16 8L24 16" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M8 16V24C8 25.1046 8.89543 26 10 26H22C23.1046 26 24 25.1046 24 24V16" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="audience-title">Home & Field Services</h3>
+                    <p class="audience-description">HVAC, plumbers, electricians, roofers, landscapers, painters</p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="audience-card">
+                <div class="audience-image">
+                    <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Clinics & Micro-practices" />
+                    <div class="image-overlay"></div>
+                </div>
+                <div class="audience-content">
+                    <div class="audience-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M16 6C13.7909 6 12 7.79086 12 10C12 12.2091 13.7909 14 16 14C18.2091 14 20 12.2091 20 10C20 7.79086 18.2091 6 16 6Z" stroke="white" stroke-width="2"/>
+                            <path d="M16 18C11.5817 18 8 21.5817 8 26H24C24 21.5817 20.4183 18 16 18Z" stroke="white" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="audience-title">Clinics & Micro-practices</h3>
+                    <p class="audience-description">Dentists, physios, chiropractors</p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="audience-card">
+                <div class="audience-image">
+                    <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Personal & Micro-B2B" />
+                    <div class="image-overlay"></div>
+                </div>
+                <div class="audience-content">
+                    <div class="audience-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <rect x="6" y="6" width="20" height="14" rx="2" stroke="white" stroke-width="2"/>
+                            <circle cx="16" cy="13" r="3" stroke="white" stroke-width="2"/>
+                            <path d="M6 26L10 22L16 28L22 22L26 26" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="audience-title">Personal & Micro-B2B</h3>
+                    <p class="audience-description">Photographers, trainers, bookkeepers, IT support</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- The DDA Way Section -->
+    <!-- <section id="superdesi-way" class="superdesi-way">
+        <div class="container">
+            <h2 class="section-title">The SuperDesi Way</h2>
+            <p class="section-subtitle">A simple, low-stress process designed for clear communication and quick wins.</p>
+            
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3 class="step-title">Discover</h3>
+                    <p class="step-subtitle">Fast diagnosis call</p>
+                    <p class="step-description">Identify your #1 lead opportunity</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3 class="step-title">Design & Build</h3>
+                    <p class="step-subtitle">Conversion-first build</p>
+                    <p class="step-description">Launch a conversion-ready site</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3 class="step-title">Automate</h3>
+                    <p class="step-subtitle">Save hours weekly</p>
+                    <p class="step-description">Free up 5–10 hours weekly</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h3 class="step-title">Launch & Improve</h3>
+                    <p class="step-subtitle">Measurable results</p>
+                    <p class="step-description">Track results and grow smarter</p>
+                </div>
+            </div>
+        </div>
+    </section> -->
+    <section id="superdesi-way" class="superdesi-way">
+    <div class="container">
+        <h2 class="section-title">The SuperDesi Way</h2>
+        <p class="section-subtitle">A simple, low-stress process designed for clear communication and quick wins.</p>
+
+        <div class="process-grid">
+            <!-- Step 1 -->
+            <div class="process-step">
+                <div class="step-number">1</div>
+                <h3 class="step-title">Discover</h3>
+                <p class="step-subtitle">Fast diagnosis call</p>
+                <p class="step-description">Identify your #1 lead opportunity</p>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="process-step">
+                <div class="step-number">2</div>
+                <h3 class="step-title">Design & Build</h3>
+                <p class="step-subtitle">Conversion-first build</p>
+                <p class="step-description">Launch a conversion-ready site</p>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="process-step">
+                <div class="step-number">3</div>
+                <h3 class="step-title">Automate</h3>
+                <p class="step-subtitle">Save hours weekly</p>
+                <p class="step-description">Free up 5–10 hours weekly</p>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="process-step">
+                <div class="step-number">4</div>
+                <h3 class="step-title">Launch & Improve</h3>
+                <p class="step-subtitle">Measurable results</p>
+                <p class="step-description">Track results and grow smarter</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- What You Get Section -->
+    <section class="what-you-get">
+        <div class="container">
+            <div class="benefits-grid">
+                <div class="benefits-column">
+                    <h2 class="benefits-title">What you get</h2>
+                    <ul class="benefits-list">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M16.25 6.25L7.5 15L3.75 11.25" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            One-page or lean multi-page site
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M16.25 6.25L7.5 15L3.75 11.25" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Technical set-up (SSL, analytics, spam protection)
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M16.25 6.25L7.5 15L3.75 11.25" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Performance-first build (caching, asset compression)
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M16.25 6.25L7.5 15L3.75 11.25" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Form and call tracking with dashboard snapshots
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M16.25 6.25L7.5 15L3.75 11.25" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Practical AI automations (lead routing, calendars, etc.)
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M16.25 6.25L7.5 15L3.75 11.25" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Full ownership, editable files, and training videos
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="benefits-column">
+                    <h2 class="benefits-title">Results our clients care about</h2>
+                    <ul class="results-list">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M16.25 6.25L7.5 15L3.75 11.25" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            A site that loads fast and looks trustworthy on any phone.
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M16.25 6.25L7.5 15L3.75 11.25" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            More enquiries with fewer clicks and clearer copy.
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M16.25 6.25L7.5 15L3.75 11.25" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Less manual admin thanks to practical automations.
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M16.25 6.25L7.5 15L3.75 11.25" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Visibility into what's working (so you can invest wisely).
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="packages">
+        <div class="container">
+            <h2 class="section-title">Simple, Fixed-Fee Packages</h2>
+            <p class="section-subtitle">We'll tailor the scope to your goals and toolstack. No jargon, no surprises.
+✓ 30-day money-back guarantee ✓ Free SSL certificate
+
+            </p>
+            
+            <div class="packages-grid">
+                <div class="package-card">
+                    <h3 class="package-title">One-Page Sprint Starting at just $500</h3>
+                    <p class="package-description">Transform your small business with a website that ranks on Google and converts visitors into customers. Starting at just $500</p>
+                    <div class="package-timeline">Typically 7 days</div>
+                    
+                    <ul class="package-features">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            One-Time Setup Fee
+                        </li>
+                         <li>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Technical SEO
+                        </li>
+                         <li>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            High Conversion Rate
+                        </li>
+                         <li>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Works On Every Device
+                        </li>
+                         <li>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            High Resoultion Images
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Conversion-led one-pager
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Copy outline
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Analytics setup
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Basic automations
+                        </li>
+                    </ul>
+                    
+                    
+                     <button class="package-btn" >Get Started</button>
+
+                  
+                </div>
+                
+                <div class="package-card">
+                    <h3 class="package-title">Growth Site</h3>
+                    <p class="package-description">With our expert design team, your new website will rank higher in search, convert more leads, and give customers the effortless experience they expect. Includes everything in One-Page Sprint and more.</p>
+                    <div class="package-timeline">Scalable</div>
+                    
+                    <ul class="package-features">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            4–8 pages
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Blog/resources ready
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Advance Search Engine Optimization
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            100% Custom Layout & Design
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Priority Support
+                        </li>
+                         <li>
+                            
+                        </li>
+                         <li>
+                            
+                        </li>
+                         <li>
+                            
+                        </li>
+                         <li>
+                            
+                        </li>
+                          </li>
+                         <li>
+                            
+                        </li>
+                         <li>
+                            
+                        </li>
+                         <li>
+                            
+                        </li>
+                          </li>
+                          </li>
+                         <li>
+                            
+                        </li>
+                         <li>
+                            
+                        </li>
+                         <li>
+                            
+                        </li>
+                    </ul>
+                    
+                    <button class="package-btn" >Get Started</button>
+                </div>
+                
+                <div class="package-card">
+                    <h3 class="package-title">Automation Starter</h3>
+                    <p class="package-description">Add smart automations to your existing site that cut manual work, speed up responses, and keep leads moving—so you save hours every week without a rebuild.</p>
+                    <div class="package-timeline">Integrates with your tools</div>
+                    
+                    <ul class="package-features">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Smart Lead Handling Flows
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            Automated Calendars & Reminders
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            CRM & Tool Integrations
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                           Follow-Up Sequences
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                           Customisable Templates
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M13.5 4.5L6 12L2.5 8.5" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                           Performance Dashboard Reporting
+                        </li>
+
+                           </li>
+                         <li>
+                            
+                        </li>
+                         <li>
+                            
+                        </li>
+                         <li>
+                            
+                        </li>
+                          </li>
+                         <li>
+                            
+                        </li>
+                         <li>
+                            
+                        </li>
+                         <li>
+                            
+                        </li>
+                          </li>
+                          </li>
+                         <li>
+                            
+                        </li>
+                         <li>
+                            
+                        </li>
+                         <li>
+                            
+                        </li>
+                    </ul>
+                    
+                    <button class="package-btn" >Get Started</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"SuperDesi rebuilt our site, then automated enquiries and follow-ups. We spend less time chasing and more time serving customers."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://superdesi.ai/wp-content/uploads/2025/09/test-2.jpeg?auto=format&fit=crop&w=100&q=80" alt="HVAC Owner" />
+                        </div>
+                        <div class="author-info">
+                            <div class="author-name">Owner, HVAC firm</div>
+                            <div class="author-company">Logan Square</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Leads used to get lost. Now everything routes to the right person with an acknowledgement within minutes."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://superdesi.ai/wp-content/uploads/2025/09/test-1.jpeg?auto=format&fit=crop&w=100&q=80" alt="Clinic Manager" />
+                        </div>
+                        <div class="author-info">
+                            <div class="author-name">Clinic Manager</div>
+                            <div class="author-company">West Loop</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            
+            <div class="faq-list">
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do I really need a new website, or can you improve my existing one?</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We can do both. If your current site is functional but slow or dated, we’ll optimise it. If it’s beyond fixing, a new build may be faster and more cost-effective.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What’s the difference between a one-page site and a multi-page site?</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>A one-page site is ideal for credibility and fast launches. Multi-page sites are better if you offer multiple services, target different areas, or need stronger SEO.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How long does it take to launch?</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Most one-page sprints are ready in 10–14 days. Multi-page builds typically take 3–5 weeks, depending on content and feedback speed.</p>
+                    </div>
+                </div>
+                
+               
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do I need a full website or is a one-pager enough?</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>If you offer a focused service in one area, a one-pager converts well and is easier to maintain. We can always expand it into a larger 'Growth Site' later as your business grows.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Will AI make our brand sound robotic?</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Not at all. We use AI for practical automations like lead routing and scheduling, not for customer-facing content. Your brand voice stays authentic and human.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Can you work with our existing tools?</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we integrate with most popular tools and platforms. We'll work with your existing CRM, scheduling system, and other business tools to create seamless workflows.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What about ongoing updates?</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>You get full ownership of your site and training videos to make basic updates yourself. For larger changes or ongoing support, we offer maintenance packages.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact-form" class="contact-form">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-content">
+                    <h2 class="form-title">Ready for a site that earns trust?</h2>
+                    <p class="form-subtitle">And automations that save hours every week? Let's talk.</p>
+                    
+                    <form class="contact-form-fields" action="submit-form.php" method="POST">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullName">Full Name *</label>
+                                <input type="text" id="fullName" name="fullName" placeholder="Jane Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" placeholder="jane@company.com" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="goal">What's your top goal?</label>
+                            <select id="goal" name="goal">
+                                <option value="">Leads, bookings, or calls</option>
+                                <option value="leads">More leads</option>
+                                <option value="bookings">More bookings</option>
+                                <option value="calls">More calls</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="project">Tell us about your project</label>
+                            <textarea id="project" name="project" placeholder="What's the one thing you'd change first?" rows="4"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="form-submit-btn">Book a Free Consultation</button>
+                        
+                        
+                    </form>
+                </div>
+                
+                <div class="form-image">
+                    <img src="https://superdesi.ai/wp-content/uploads/2025/09/contact.jpeg?auto=format&fit=crop&w=1000&q=80" alt="Contact Us" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- Footer -->
+  <footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-text">
+        © 2025 SuperDesi Ltd. Proudly serving entrepreneurs worldwide.
+      </div>
+
+      <nav class="footer-links" aria-label="Legal">
+        <a href="/privacy-policy.html" class="footer-text" style="color:#fff;text-decoration:none">Privacy Policy</a>
+        <span class="divider" aria-hidden="true" style="color:#fff;text-decoration:none">•</span>
+        <a href="/cookie-policy.html" class="footer-text" style="color:#fff;text-decoration:none">Cookie Policy</a>
+        <span class="divider" aria-hidden="true" style="color:#fff;text-decoration:none">•</span>
+        <a href="/terms-of-service.html" class="footer-text" style="color:#fff;text-decoration:none">Terms of Use</a>
+      </nav>
+
+      <div class="footer-social">
+        <a href="#" class="social-link" aria-label="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="2" y="9" width="4" height="12" stroke="currentColor" stroke-width="2"/>
+            <circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Email">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="currentColor" stroke-width="2"/>
+            <polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Phone">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+    <script src="script.js"></script>
+    <!-- AOS JS -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,   // animation duration (ms)
+    offset: 100,     // trigger point (px before element enters view)
+    once: true       // animate only once
+  });
+</script>
+
+</body>
+</html>
